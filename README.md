@@ -10,6 +10,8 @@
 Explore the last living glade, uncover ancient relics, and reach the **Hourseed Tree** before the final second runs out.  
 Every death reveals fragments of forgotten lore and each run brings you closer to the truth.
 
+Play the game here: [Echoes of the Grove](https://sagaciouspangolin.itch.io/echoes-of-the-grove)
+
 ---
 
 ## Story
